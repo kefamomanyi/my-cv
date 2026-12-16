@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Kefa Momanyi CV</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background-color: red;
+      color: #193042;
+      font: 16px/1.6 Arial, sans-serif;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 12px;
+      background-color: white;
+    }
+
+    nav a {
+      color: #176b87;
+    }
+
+    main {
+      max-width: 950px;
+      margin: 25px auto;
+    }
+
+    .home-intro,
+    .card {
+      margin: 20px 0;
+      padding: 20px;
+      background-color: white;
+      border-radius: 10px;
+    }
+
+    .home-intro {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    .profile-image {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 6px;
+      background-color: #176b87;
+      color: white;
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      .home-intro {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="index.html" aria-current="page">1. Home</a>
+    <a href="experience.html">2. Personal Experience</a>
+    <a href="hobbies.html">3. Hobbies</a>
+    <a href="contacts.html">4. Contacts</a>
+  </nav>
+
+  <main>
+    <section class="home-intro">
+      <img class="profile-image" src="profile.png" alt="Photo of Kefa Momanyi">
+
+      <div>
+        <h1>Kefa Momanyi</h1>
+        <p>Second-year student pursuing a Bachelor's degree in Information Technology.</p>
+        <p>Welcome to my CV. Use the links above to learn about my experience, hobbies, and contact details.</p>
+        <a class="button" href="experience.html">Continue to Personal Experience →</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>About Me</h2>
+      <p>After completing my studies, I hope to gain work experience and build a career in technology.</p>
+    </section>
+  </main>
+</body>
+</html>
